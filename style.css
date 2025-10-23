@@ -1,0 +1,193 @@
+body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #bd7d7d;
+    }
+    header, footer {
+      background: #0d0825;
+      color: #fff;
+      padding: 15px;
+      text-align: center;
+      width: 100%;
+    }
+    nav {
+      background: #3efd04;
+      color: #fff;
+      display: flex;
+      justify-content: center;
+      gap: 70px;
+      padding: 30px;
+    }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .section {
+      padding: 40px 20px;
+      /* max-width: 1000px; */
+      margin: auto;
+    }
+    .menu-item {
+      background: #fff;
+      margin-bottom: 20px;
+      border-radius: 8px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(100px, 4fr));
+    gap: 20px;
+    }
+    footer p {
+      margin: 5px 0;
+    }
+  #imagesection{
+
+    display: grid;
+    grid-template-columns: repeat(2,2fr);
+    justify-content: space-between;
+    
+
+  }
+  .imageone{
+  margin-left: 100px;
+  }
+  .row{
+    left: 0;
+    display: flex;
+  }
+
+  .main{
+    width: 100%;
+    height: auto;
+   
+  }
+.sectionabout{
+    margin-left: 100px;
+}
+.head{
+    text-align: center;
+    margin-top: 30px;
+}
+.para{
+    margin-top: 30px;
+    text-align: center;
+    margin-bottom: 100px;
+}
+.hai{
+    width: 100%;
+    background-color: #fd0404;
+    overflow: hidden;
+    height: 300px;
+
+
+}
+.gridcard {
+  display: grid;
+  grid-template-columns: repeat(3, 2fr);
+  gap: 20px;
+  padding: 20px;
+}
+
+.class {
+  background: #f8f8f8;
+  padding: 15px;
+  border-radius: 8px;
+  text-align: center;
+}
+.sectioncontact,h1{
+  text-align: center;
+
+  margin-top: 50px;
+  justify-content: center;
+}
+
+/* media query */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.nav-bar {
+  background: #0cfd04;
+  padding: 20px;
+  position: relative;
+}
+
+/* Hide the checkbox */
+.menu-check {
+  display: none;
+}
+
+/* Menu label (acts as a toggle button) */
+.menu-label {
+  display: none;
+  color: white;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+/* Nav links default for desktop */
+.nav-links {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  display: flex;
+  justify-content: center;
+}
+
+/* -------- Responsive: Mobile -------- */
+@media (max-width: 420px) {
+  .menu-label {
+    display: block;
+    padding: 10px;
+  }
+
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    background: #fd0404;
+    position: absolute;
+    top: 60px;
+    left: 0;
+    width: 100%;
+    padding: 20px;
+    gap: 20px;
+  }
+  .menu-check:checked ~ .nav-links {
+    display: flex;
+  }
+
+#first{
+ height:400px;
+ width: 250px;
+  margin-left: -19px;
+}
+.image{
+  display: none;
+   height: 250px;
+ width: 250px;
+}
+.sectionabout{
+  margin-top: 20%;
+  margin-left: 10px;
+}
+.gridcard {
+  display: block;
+  gap: 20px;
+  padding: 20px;
+}
+
+}
+
+
+
+
